@@ -170,6 +170,57 @@
                                         <source src="{{ asset('videos/For_a_stronger_min.mp4') }}" type="video/mp4">
                                     </video>
                                 </div>
+                                <!-- video 4 -->
+                                <div class="col-lg-4 col-md-4 col-12 text-center">
+                                    <video class="contractor-video"
+                                        preload="none"
+                                        loop
+                                        autoplay
+                                        playsinline
+                                        muted>
+                                        <!-- <source src="{{ asset('videos/For_a_stronger_min.webm') }}" type="video/webm"> -->
+                                        <source src="{{ asset('videos/contractor_se_seekho_new1.mp4') }}" type="video/mp4">
+                                    </video>
+                                </div>
+                                <!-- video 5 -->
+                                <div class="col-lg-4 col-md-4 col-12 text-center">
+                                    <video class="contractor-video"
+                                        preload="none"
+                                        loop
+                                        autoplay
+                                        playsinline
+                                        muted>
+                                        <!-- <source src="{{ asset('videos/For_a_stronger_min.webm') }}" type="video/webm"> -->
+                                        <source src="{{ asset('videos/contractor_se_seekho_new2.mp4') }}" type="video/mp4">
+                                    </video>
+                                </div>
+                                <!-- video 6 -->
+                                <div class="col-lg-4 col-md-4 col-12 text-center">
+                                    <video class="contractor-video"
+                                        preload="none"
+                                        loop
+                                        autoplay
+                                        playsinline
+                                        muted>
+                                        <!-- <source src="{{ asset('videos/For_a_stronger_min.webm') }}" type="video/webm"> -->
+                                        <source src="{{ asset('videos/contractor_se_seekho_new3.mp4') }}" type="video/mp4">
+                                    </video>
+                                </div>
+
+                                <!-- video 7 -->
+                                <!-- <div class="col-lg-4 col-md-4 col-12 text-center">
+                                    <video class="contractor-video"
+                                        preload="none"
+                                        loop
+                                        autoplay
+                                        playsinline
+                                        muted>
+                                        
+                                        <source src="{{ asset('videos/contractor_se_seekho_new4.mp4') }}" type="video/mp4">
+                                    </video>
+                                </div> -->
+
+
 
                             </div>
                         </div>
